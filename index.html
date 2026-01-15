@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Object Data Form</title>
+  </head>
+  <body>
+    <div class="main">
+      <h1>| Personal Data Form |</h1>
+      <div id="stdForm">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" />
+        </div>
+        <div>
+          <label for="Fname">Father Name</label>
+          <input type="text" id="Fname" />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" />
+        </div>
+        <div>
+          <label for="rollNo">Id No</label>
+          <input type="number" id="rollNo" />
+        </div>
+        <div>
+          <label for="batch">Batch</label>
+          <input type="text" id="batch" />
+        </div>
+      </div>
+      <div>
+        <button onclick="addData()">Add Data</button>
+        <button onclick="showKeys()">Show Keys</button>
+        <button onclick="showValues()">Show Values</button>
+      </div>
+      <div id="output"></div>
+    </div>
+     <!-- <div class="main">
+      <h1>Student's Data Form</h1>
+      <form id="stdForm">
+        <div>
+          <label for="name">Name</label>
+          <input type="text" id="name" />
+        </div>
+        <div>
+          <label for="Fname">Name</label>
+          <input type="text" id="Fname" />
+        </div>
+        <div>
+          <label for="age">Age</label>
+          <input type="number" id="age" />
+        </div>
+        <div>
+          <label for="rollNo">Id No</label>
+          <input type="number" id="rollNo" />
+        </div>
+        <div>
+          <label for="batch">Batch</label>
+          <input type="text" id="batch" />
+        </div>
+      </form>
+
+      <div>
+        <button id="showData">Add Data</button>
+        <button id="showKeys">Show Keys</button>
+        <button id="showValues">Show Values</button>
+      </div>
+      <div id="output"></div>
+    </div> -->
+    <script src="./app.js"></script>
+  </body>
+</html>
